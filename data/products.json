@@ -1,0 +1,165 @@
+[
+    {
+        "id": 4,
+        "title": "WINDBREAKER",
+        "category": true,
+        "description": "100% Cotton",
+        "thumbnail": "/exampleThumbnail.png",
+        "images": [
+            "https://lh3.googleusercontent.com/d/1pIrpROvKTlpVJy_SxvxSVVTeUzk5stZu=w1200",
+            "https://lh3.googleusercontent.com/d/1VFDhLYVufULsph_4CeWqvUF0ba1Vkeag=w1200",
+            "https://lh3.googleusercontent.com/d/1Q2GjIC_GFxSy6FvnUKZdD95HdsXEgWRI=w1200",
+            "https://lh3.googleusercontent.com/d/1S7-0-nyZ6l-9zKxlO7x-lTmALYFp12K2=w1200"
+        ],
+        "size": [
+            { "name": "S", "length": 68, "sleeveLength": 60, "width": 52 },
+            { "name": "M", "length": 70, "sleeveLength": 62, "width": 54 },
+            { "name": "L", "length": 72, "sleeveLength": 64, "width": 56 },
+            { "name": "XL", "length": 74, "sleeveLength": 66, "width": 58 }
+        ],
+        "price": 900000,
+        "instruction": [1, 2, 3]
+    },
+    {
+        "id": 0,
+        "title": "BOAT EYE JUDOGI",
+        "category": true,
+        "description": "",
+        "thumbnail": "/exTN_0.png",
+        "images": [
+            "https://lh3.googleusercontent.com/d/1CO8vO09hYR_ZD3VgjOaxQk--r_Yl1KZZ=w1200",
+            "https://lh3.googleusercontent.com/d/16xWNR2OTfWIUHEHQOARct6va_DQwIfwf=w1200",
+            "https://lh3.googleusercontent.com/d/17wm9AIDoFKySjdpVIzNsKImajYzdrrjd=w1200",
+            "https://lh3.googleusercontent.com/d/1pYhPkKS1wNbYmN8JK-bokOcitKbd4lDP=w1200"
+        ],
+        "size": [],
+        "price": 3800000,
+        "instruction": [1, 2, 3]
+    },
+    {
+        "id": 1,
+        "title": "BOAT EYE TEE",
+        "category": true,
+        "description": "",
+        "thumbnail": "/exTN_1.png",
+        "images": [
+            "https://lh3.googleusercontent.com/d/1peuba7ZlxNbsPtYbxi9IpKJR7m9neItz=w1200",
+            "https://lh3.googleusercontent.com/d/1PjQ4sR7zUlXKo_B07TlQk8xpJLgYbYGL=w1200",
+            "https://lh3.googleusercontent.com/d/1A4kOjA7xkDh5yBR3hYf_eW3S-bndh3i8=w1200",
+            "https://lh3.googleusercontent.com/d/1ZO6A72Lk44HANv-lidBW91QE9LH5ngEr=w1200"
+        ],
+        "size": [],
+        "price": 600000,
+        "instruction": [1, 2, 3]
+    },
+    {
+        "id": 2,
+        "title": "RASHGUARD SHIRT",
+        "category": true,
+        "description": "",
+        "thumbnail": "/exTN_2.png",
+        "images": [
+            "https://lh3.googleusercontent.com/d/10LwVcmA3qJ57qcKbFqd0eBfybxSLWYV6=w1200",
+            "https://lh3.googleusercontent.com/d/1Fub5fxYHxyoVTgyPsQKnxnJD35UtYNVl=w1200",
+            "https://lh3.googleusercontent.com/d/1KGiCgn_kaUYLOnBGMrw9h136Fwf5lJ0S=w1200",
+            "https://lh3.googleusercontent.com/d/1eG-atGysm9zBzsBn7Uk0sTHnKKbkXz4l=w1200"
+        ],
+        "size": [],
+        "price": 800000,
+        "instruction": [1, 2, 3]
+    },
+    {
+        "id": 3,
+        "title": "BOAT EYE BRA",
+        "category": true,
+        "description": "",
+        "thumbnail": "/exTN_3.png",
+        "images": [
+            "https://lh3.googleusercontent.com/d/1jO5JHSwkEzOsSbX0l-foywZhk3PziCTS=w1200",
+            "https://lh3.googleusercontent.com/d/1iD0et-VAoK03BfId0nlHnn5KpgURaVLX=w1200",
+            "https://lh3.googleusercontent.com/d/1E4-nNegkwSFaiH9QIPozgcGD-WDlgszM=w1200",
+            "https://lh3.googleusercontent.com/d/1ehfY4FCfeqTivG544iV_qdcUG-FKCm1F=w1200"
+        ],
+        "size": [],
+        "price": 600000,
+        "instruction": [1, 2, 3]
+    },
+    {
+        "id": 5,
+        "title": "ATHLETIC SHORT",
+        "category": true,
+        "description": "",
+        "thumbnail": "/exTN_5.png",
+        "images": [
+            "https://lh3.googleusercontent.com/d/1q5IwCs27cjxOV_0ciLzDY8JKOClay5ok=w1200",
+            "https://lh3.googleusercontent.com/d/1fw-d5LSK4xg_-4HtM2aVxA5R-KNzzvBZ=w1200",
+            "https://lh3.googleusercontent.com/d/17S5YAGqiYFw6QxR7SdNMe53jNrU2cM0M=w1200",
+            "https://lh3.googleusercontent.com/d/1yUj_KNNtqRtz-5P-zynIClpI8t7XYGPz=w1200"
+        ],
+        "size": [],
+        "price": 450000,
+        "instruction": [1, 2, 3]
+    },
+    {
+        "id": 6,
+        "title": "RASHGUARD SHORT",
+        "category": true,
+        "description": "",
+        "thumbnail": "/exTN_6.png",
+        "images": [
+            "https://lh3.googleusercontent.com/d/10LwVcmA3qJ57qcKbFqd0eBfybxSLWYV6=w1200",
+            "https://lh3.googleusercontent.com/d/1KGiCgn_kaUYLOnBGMrw9h136Fwf5lJ0S=w1200",
+            "https://lh3.googleusercontent.com/d/1lz4Y3mOH5D2J-uV7fDQtt223uXckFMYh=w1200",
+            "https://lh3.googleusercontent.com/d/1lz4Y3mOH5D2J-uV7fDQtt223uXckFMYh=w1200"
+        ],
+        "size": [],
+        "price": 600000,
+        "instruction": [1, 2, 3]
+    },
+    {
+        "id": 7,
+        "title": "WOMAN SHORT",
+        "category": true,
+        "description": "",
+        "thumbnail": "/exTN_7.png",
+        "images": [
+            "https://lh3.googleusercontent.com/d/1jO5JHSwkEzOsSbX0l-foywZhk3PziCTS=w1200",
+            "https://lh3.googleusercontent.com/d/1E4-nNegkwSFaiH9QIPozgcGD-WDlgszM=w1200",
+            "https://lh3.googleusercontent.com/d/1LS9wgKd673aJywy5PkEubwK__jtncYSA=w1200",
+            "https://lh3.googleusercontent.com/d/1YEow18esnYGI-QCvcgsVeH_ka37yIrfa=w1200"
+        ],
+        "size": [],
+        "price": 600000,
+        "instruction": [1, 2, 3]
+    },
+    {
+        "id": 8,
+        "title": "HAT",
+        "category": true,
+        "description": "",
+        "thumbnail": "/exTN_7.png",
+       "images": [
+            "https://lh3.googleusercontent.com/d/1NqxChNw704SQTqOapKH9ND_0up3j1pKn=w1200",
+            "https://lh3.googleusercontent.com/d/1pw0R9vmNTlmDGH5byI6Z3ooaLEp8XU4Q=w1200"
+        ],
+        "size": [],
+        "price": 600000,
+        "instruction": [1, 2, 3]
+    },
+     {
+        "id": 9,
+        "title": "RAINCOAT",
+        "category": true,
+        "description": "",
+        "thumbnail": "/exTN_7.png",
+       "images": [
+            "https://lh3.googleusercontent.com/d/19kV7rt3F1OwcqT-XKscLGPh4sOVnESyn=w1200",
+            "https://lh3.googleusercontent.com/d/13EkUMeSPw21j495FUQ4E9PhA2Dl2AyER=w1200",
+            "https://lh3.googleusercontent.com/d/1NuD9naBEb9gEgHSni072zs2_lJimQ7dO=w1200",
+            "https://lh3.googleusercontent.com/d/1lBqQy6fJCsMLZE8IFU_5wXVemQBFJUxu=w1200"
+        ],
+        "size": [],
+        "price": 600000,
+        "instruction": [1, 2, 3]
+    }
+]
