@@ -1,0 +1,53 @@
+Amazon Setup
+1. Create S3 bucket
+
+2. Setup Permission for Backend to upload to S3
+Open AWS IAM.
+Go to Policies → Create policy.
+Select the JSON editor.
+Paste this policy:
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": [
+        "s3:PutObject"
+      ],
+      "Resource": "arn:aws:s3:::hai-dojo-product-images/products/*"
+    }
+  ]
+}
+Click Next.
+Name the policy HaiBackendS3UploadPolicy.
+Create the policy.
+
+3. Create IAM user:
+In IAM, go to Users → Create user.
+Name: hai-backend-local.
+Create the user.
+Open the user → Permissions → Add permissions → Attach policies directly.
+Select HaiBackendS3UploadPolicy.
+Finish attaching the policy.
+Open Security credentials → Create access key.
+Select the use case for local code and create the key.
+Save the Access Key ID and Secret Access Key somewhere secure. Don't send them to anyone or commit them to GitHub.
+
+AKIAU6GDY5NPBRIOAI5P (access key)
+/5rI3hyglZ1mPLI1dLZZ9mA2J+6asyY+I3b6A6F5 (secret key)
+
+4. Instal AWS CLI then config: (in p-shell)
+
+AWS Access Key ID: YOUR_ACCESS_KEY
+AWS Secret Access Key: YOUR_SECRET_KEY
+Default region name: ap-southeast-1
+Default output format: json
+
+5. Put CloudFront in front of the bucket (for the img to be public)
+Follow these settings:
+Setting	What to select
+Distribution name	hai-dojo-images-cdn
+Distribution type	Standard distribution
+Origin type	Amazon S3
+S3 origin	hai-dojo-product-images
+Origin settings	Use recommended origin settings

@@ -1,47 +1,75 @@
 [
     {
-        "id": 4,
+        "id": 1,
         "title": "WINDBREAKER",
         "category": true,
         "description": "100% Cotton",
-        "thumbnail": "/exampleThumbnail.png",
+        "thumbnail": "https://lh3.googleusercontent.com/d/1IaxIJmt4ExSv5EA0xEFqGEMXMImntwFW=w1200",
         "images": [
             "https://lh3.googleusercontent.com/d/1pIrpROvKTlpVJy_SxvxSVVTeUzk5stZu=w1200",
             "https://lh3.googleusercontent.com/d/1VFDhLYVufULsph_4CeWqvUF0ba1Vkeag=w1200",
             "https://lh3.googleusercontent.com/d/1Q2GjIC_GFxSy6FvnUKZdD95HdsXEgWRI=w1200",
             "https://lh3.googleusercontent.com/d/1S7-0-nyZ6l-9zKxlO7x-lTmALYFp12K2=w1200"
         ],
-        "size": [
-            { "name": "S", "length": 68, "sleeveLength": 60, "width": 52 },
-            { "name": "M", "length": 70, "sleeveLength": 62, "width": 54 },
-            { "name": "L", "length": 72, "sleeveLength": 64, "width": 56 },
-            { "name": "XL", "length": 74, "sleeveLength": 66, "width": 58 }
+        "price": 1000000,
+        "instruction": [
+            1,
+            2,
+            3
         ],
-        "price": 900000,
-        "instruction": [1, 2, 3]
+        "size": [
+            {
+                "name": "S",
+                "length": 68,
+                "sleeveLength": 60,
+                "width": 52
+            },
+            {
+                "name": "M",
+                "length": 70,
+                "sleeveLength": 62,
+                "width": 54
+            },
+            {
+                "name": "L",
+                "length": 72,
+                "sleeveLength": 64,
+                "width": 56
+            },
+            {
+                "name": "XL",
+                "length": 74,
+                "sleeveLength": 66,
+                "width": 58
+            }
+        ]
     },
     {
-        "id": 0,
+        "id": 2,
         "title": "BOAT EYE JUDOGI",
         "category": true,
         "description": "",
-        "thumbnail": "/exTN_0.png",
+        "thumbnail": "https://lh3.googleusercontent.com/d/1-SWhOsGAZa9o1z0Pt03EjDJZDPncbhT9=w1200",
         "images": [
             "https://lh3.googleusercontent.com/d/1CO8vO09hYR_ZD3VgjOaxQk--r_Yl1KZZ=w1200",
             "https://lh3.googleusercontent.com/d/16xWNR2OTfWIUHEHQOARct6va_DQwIfwf=w1200",
-            "https://lh3.googleusercontent.com/d/17wm9AIDoFKySjdpVIzNsKImajYzdrrjd=w1200",
+            "https://lh3.googleusercontent.com/d/1CmVEc9BCFsUyA86iptQReyoLAm8NIIhF=w1200",
             "https://lh3.googleusercontent.com/d/1pYhPkKS1wNbYmN8JK-bokOcitKbd4lDP=w1200"
         ],
         "size": [],
         "price": 3800000,
-        "instruction": [1, 2, 3]
+        "instruction": [
+            1,
+            2,
+            3
+        ]
     },
     {
-        "id": 1,
+        "id": 4,
         "title": "BOAT EYE TEE",
         "category": true,
         "description": "",
-        "thumbnail": "/exTN_1.png",
+        "thumbnail": "https://lh3.googleusercontent.com/d/1PyXetwfIIBVg0HloMWsbeOI2L_AyD0FN=w1200",
         "images": [
             "https://lh3.googleusercontent.com/d/1peuba7ZlxNbsPtYbxi9IpKJR7m9neItz=w1200",
             "https://lh3.googleusercontent.com/d/1PjQ4sR7zUlXKo_B07TlQk8xpJLgYbYGL=w1200",
@@ -50,14 +78,18 @@
         ],
         "size": [],
         "price": 600000,
-        "instruction": [1, 2, 3]
+        "instruction": [
+            1,
+            2,
+            3
+        ]
     },
     {
-        "id": 2,
+        "id": 5,
         "title": "RASHGUARD SHIRT",
         "category": true,
         "description": "",
-        "thumbnail": "/exTN_2.png",
+        "thumbnail": "https://lh3.googleusercontent.com/d/1eGpn29Q_WFFjhtLlm1g9Q797fIhnKfmY=w1200",
         "images": [
             "https://lh3.googleusercontent.com/d/10LwVcmA3qJ57qcKbFqd0eBfybxSLWYV6=w1200",
             "https://lh3.googleusercontent.com/d/1Fub5fxYHxyoVTgyPsQKnxnJD35UtYNVl=w1200",
@@ -66,14 +98,18 @@
         ],
         "size": [],
         "price": 800000,
-        "instruction": [1, 2, 3]
+        "instruction": [
+            1,
+            2,
+            3
+        ]
     },
     {
-        "id": 3,
+        "id": 6,
         "title": "BOAT EYE BRA",
         "category": true,
         "description": "",
-        "thumbnail": "/exTN_3.png",
+        "thumbnail": "https://lh3.googleusercontent.com/d/13hu-WM4VuwrgGzd2iaZXmBxqnZubVptN=w1200",
         "images": [
             "https://lh3.googleusercontent.com/d/1jO5JHSwkEzOsSbX0l-foywZhk3PziCTS=w1200",
             "https://lh3.googleusercontent.com/d/1iD0et-VAoK03BfId0nlHnn5KpgURaVLX=w1200",
@@ -82,14 +118,18 @@
         ],
         "size": [],
         "price": 600000,
-        "instruction": [1, 2, 3]
+        "instruction": [
+            1,
+            2,
+            3
+        ]
     },
     {
-        "id": 5,
+        "id": 7,
         "title": "ATHLETIC SHORT",
         "category": true,
         "description": "",
-        "thumbnail": "/exTN_5.png",
+        "thumbnail": "https://lh3.googleusercontent.com/d/1Fi4sDOLOEngRFEKfUTr-PFOJFUGRrRKT=w1200",
         "images": [
             "https://lh3.googleusercontent.com/d/1q5IwCs27cjxOV_0ciLzDY8JKOClay5ok=w1200",
             "https://lh3.googleusercontent.com/d/1fw-d5LSK4xg_-4HtM2aVxA5R-KNzzvBZ=w1200",
@@ -98,14 +138,18 @@
         ],
         "size": [],
         "price": 450000,
-        "instruction": [1, 2, 3]
+        "instruction": [
+            1,
+            2,
+            3
+        ]
     },
     {
-        "id": 6,
+        "id": 8,
         "title": "RASHGUARD SHORT",
         "category": true,
         "description": "",
-        "thumbnail": "/exTN_6.png",
+        "thumbnail": "https://lh3.googleusercontent.com/d/1TmuQlSbdArW96-SScE7sWWmhNZJQvSk-=w1200",
         "images": [
             "https://lh3.googleusercontent.com/d/10LwVcmA3qJ57qcKbFqd0eBfybxSLWYV6=w1200",
             "https://lh3.googleusercontent.com/d/1KGiCgn_kaUYLOnBGMrw9h136Fwf5lJ0S=w1200",
@@ -114,14 +158,18 @@
         ],
         "size": [],
         "price": 600000,
-        "instruction": [1, 2, 3]
+        "instruction": [
+            1,
+            2,
+            3
+        ]
     },
     {
-        "id": 7,
+        "id": 9,
         "title": "WOMAN SHORT",
         "category": true,
         "description": "",
-        "thumbnail": "/exTN_7.png",
+        "thumbnail": "https://lh3.googleusercontent.com/d/1fKmaB1l2TgjR-gLTEit6VoFYsQxItaRH=w1200",
         "images": [
             "https://lh3.googleusercontent.com/d/1jO5JHSwkEzOsSbX0l-foywZhk3PziCTS=w1200",
             "https://lh3.googleusercontent.com/d/1E4-nNegkwSFaiH9QIPozgcGD-WDlgszM=w1200",
@@ -130,29 +178,19 @@
         ],
         "size": [],
         "price": 600000,
-        "instruction": [1, 2, 3]
+        "instruction": [
+            1,
+            2,
+            3
+        ]
     },
     {
-        "id": 8,
-        "title": "HAT",
-        "category": true,
-        "description": "",
-        "thumbnail": "/exTN_7.png",
-       "images": [
-            "https://lh3.googleusercontent.com/d/1NqxChNw704SQTqOapKH9ND_0up3j1pKn=w1200",
-            "https://lh3.googleusercontent.com/d/1pw0R9vmNTlmDGH5byI6Z3ooaLEp8XU4Q=w1200"
-        ],
-        "size": [],
-        "price": 600000,
-        "instruction": [1, 2, 3]
-    },
-     {
-        "id": 9,
+        "id": 10,
         "title": "RAINCOAT",
         "category": true,
         "description": "",
-        "thumbnail": "/exTN_7.png",
-       "images": [
+        "thumbnail": "https://lh3.googleusercontent.com/d/1uWvBRw-KZpu0Itub9sVdXtNn_VsMMi9G=w1200",
+        "images": [
             "https://lh3.googleusercontent.com/d/19kV7rt3F1OwcqT-XKscLGPh4sOVnESyn=w1200",
             "https://lh3.googleusercontent.com/d/13EkUMeSPw21j495FUQ4E9PhA2Dl2AyER=w1200",
             "https://lh3.googleusercontent.com/d/1NuD9naBEb9gEgHSni072zs2_lJimQ7dO=w1200",
@@ -160,6 +198,10 @@
         ],
         "size": [],
         "price": 600000,
-        "instruction": [1, 2, 3]
+        "instruction": [
+            1,
+            2,
+            3
+        ]
     }
 ]
