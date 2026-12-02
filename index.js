@@ -31,6 +31,9 @@ const allowedOrigins = [
     'http://localhost:5175',
     'http://192.168.1.15:5175',
     'http://localhost:8080',
+
+    process.env.FRONTEND_URL,
+    process.env.ADMIN_URL,
 ]
 
 app.use(cors({

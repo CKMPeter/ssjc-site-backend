@@ -1,4 +1,5 @@
 Amazon Setup
+//S3 setup
 1. Create S3 bucket
 
 2. Setup Permission for Backend to upload to S3
@@ -12,7 +13,8 @@ Paste this policy:
     {
       "Effect": "Allow",
       "Action": [
-        "s3:PutObject"
+        "s3:PutObject",
+	"s3:GetObject"
       ],
       "Resource": "arn:aws:s3:::hai-dojo-product-images/products/*"
     }
@@ -51,3 +53,106 @@ Distribution type	Standard distribution
 Origin type	Amazon S3
 S3 origin	hai-dojo-product-images
 Origin settings	Use recommended origin settings
+
+5. create IAM role:
+n IAM, open Roles → Create role.
+Select AWS service as the trusted entity.
+Select EC2 as the use case.
+Click Next.
+Search for and select HaiEC2S3AccessPolicy.
+Click Next.
+Name the role HaiEC2S3Role.
+Create the role.
+
+//Amplify setup:
+needs GitHub src for easy deploy.
+
+
+//EC2 for express server:
+name: hai-dojo-backend
+
+server: Application and OS Images (AMI)
+Ubuntu Server 24.04 LTS
+64-bit x86
+
+Instance type:
+t3.micro
+
+A small starting instance. Check the pricing and your account's free-tier eligibility before launching.
+
+Key pair
+- Click Create new key pair.
+- Name: hai-backend-key
+- Key pair type: RSA
+- Private key format: .pem
+- Download and keep the file safe.
+Important
+You need this file to connect to your server. AWS won't let you download the same private key again.
+
+Network settings
+
+Enable:
+- Allow SSH traffic from: My IP
+- Allow HTTP traffic from the internet
+- Allow HTTPS traffic from the internet
+Do not add a public inbound rule for port 3000. We'll use Nginx to route public requests to Express internally.
+
+Storage
+8 GiB or 16 GiB of General Purpose SSD (gp3) is sufficient to start.
+
+Advanced details
+defaults
+
+2. Added IAM role to the EC2:
+right click-> security-> modify role-> choose the created above role
+
+3. connect to EC2 via console and setup: 
+ssh -vv -i "[link_to_your_.pem_file]" ubuntu@[public_ip]
+sudo apt update && sudo apt upgrade
+curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
+sudo apt install -y nodejs
+sudo apt install -y git
+sudo apt install -y nginx
+
+//setup nginx for it to run
+sudo systemctl enable nginx
+sudo systemctl start nginx
+
+//setup backend folder for git clone
+sudo mkdir -p /var/www/hai-backend
+sudo chown -R $USER:$USER /var/www/hai-backend
+cd /var/www/hai-backend
+
+//add config 
+sudo nano /etc/nginx/sites-available/hai-backend
+
+server {
+    listen 80;
+    server_name 47.129.221.143;
+
+    location / {
+        proxy_pass http://127.0.0.1:3000;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+
+
+//enable the config
+sudo ln -s /etc/nginx/sites-available/hai-backend /etc/nginx/sites-enabled/
+// remove default config
+sudo rm /etc/nginx/sites-enabled/default
+
+//test then reload 
+sudo nginx -t #test
+sudo systemctl reload nginx
+
+//install pm2 for continuous running.
+sudo npm install -g pm2
+
+pm2 start index.js --name hai-backend
+ 
